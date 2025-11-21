@@ -1,3 +1,4 @@
+Немного простого текста!!!
 
 Some eye candy for the holidays, including lights, trees, snowmen, pumpkins, flying sleighs and witches, snow and autumn leaves.
 
