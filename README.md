@@ -1,4 +1,4 @@
-
+Это раздел с текстом!
 Some eye candy for the holidays, including lights, trees, snowmen, pumpkins, flying sleighs and witches, snow and autumn leaves.
 
 This is along the lines of xsnow/xpenguins, and allows you to set themeable decorations on the desktop, you can choose ( at the moment ) either Halloween or Xmas themes or you can add your own.
